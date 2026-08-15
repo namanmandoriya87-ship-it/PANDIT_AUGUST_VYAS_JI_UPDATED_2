@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>|| Pandit August Vyas Ji || - Vedic & Spiritual Guidance</title>
+
+    <!-- FontAwesome for Icons (WhatsApp, Phone, Sparkles) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 1. HEADER & NAVIGATION -->
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">PANDIT AUGUST VYAS</a>
+
+            <!-- Hamburger Menu Button (Three Horizontal Lines) -->
+            <button class="hamburger-menu" id="hamburger-btn" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Puja Services</a></li>
+                <li><a href="jyotish-service.html">Jyotish Service</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 2. AUTOMATIC & MANUAL SLIDESHOW -->
+    <section class="hero-slider">
+<!-- Slide 1 -->
+        <div class="slide active">
+            <img src="img10 (2).jpg" alt="Vedic Guidance" class="slide-img">
+            <div class="slide-overlay"></div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+            <img src="img11.png" alt="Kundli Analysis" class="slide-img">
+            <div class="slide-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Expert Kundli Analysis</h1>
+                <p class="hero-subtitle">Discover Your Planetary Alignments</p>
+                <p class="hero-desc">Get tailored remedies for career, health, marriage, and family prosperity.</p>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+            <img src="img12.png" alt="Puja Services" class="slide-img">
+            <div class="slide-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Jai Shree Ram</h1>
+                <p class="hero-desc">Connect with the divine through our authentic puja services.</p>
+            </div>
+        </div>
+
+              <!-- Slide 4 -->
+        <div class="slide">
+            <img src="img13.jpg" alt="Puja Services" class="slide-img">
+            <div class="slide-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">Spiritual Puja Services</p>
+            </div>
+        </div>
+
+<!-- Slide 5 -->
+
+        <div class="slide">
+            <img src="imgB.jpg" alt="Puja Services" class="slide-img">
+            <div class="slide-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle"></p>
+            </div>
+        </div>
+
+
+        <!-- Prev / Next Manual Controls -->
+        <button class="prev-btn" onclick="moveSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="next-btn" onclick="moveSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    </section>
+
+<!-- ==========================================================================
+     MOVING TEXT BAR (LEFT TO RIGHT SCROLLING TICKER)
+     ========================================================================== -->
+<div class="middle-ticker-bar">
+    <div class="ticker-content-track">
+        <span>✨ वैदिक ज्योतिष, कुंडली परामर्श और पूजा पाठ हेतु सम्पर्क करें | वैदिक ज्योतिष, कुंडली परामर्श  ✨</span>
+        <span>✨ वैदिक ज्योतिष, कुंडली परामर्श और पूजा पाठ हेतु सम्पर्क करें | वैदिक ज्योतिष, कुंडली परामर्श  ✨</span>
+        <span>✨ वैदिक ज्योतिष, कुंडली परामर्श और पूजा पाठ हेतु सम्पर्क करें | वैदिक ज्योतिष, कुंडली परामर्श  ✨</span>
+    </div>
+</div>
+
+   <!-- ==========================================================================
+     STANDALONE PANDIT JI INTRO & ACTION BUTTONS (LIGHT THEME)
+     ========================================================================== -->
+<section class="pandit-standalone-intro">
+    <div class="intro-container">
+        <span class="sacred-intro-tag">॥ ॐ श्री गुरुभ्यो नमः ॥</span>
+        <h2 class="pandit-name">Pandit August Vyas Ji</h2>
+        <p class="pandit-experience">12+ Years Experience | Yajurveda Adhyayan | 101 & 51 Kundi Yagya Acharya</p>
+        <p class="pandit-bio-text">
+            Specializing in authentic Vedic Pujas, Havans, Mahamrityunjay Japa, Griha Pravesh, Vastu Shanti, Navgrah Dosha Nivaran, and complete 16 Hindu Sanskar ceremonies. Rituals are performed with complete Shastra Vidhi across Indore, Ujjain, throughout India, and via live online video sankalp worldwide.
+        </p>
+
+
+        <!-- 3 Action Buttons Below Intro -->
+        <div class="intro-action-buttons">
+            <!-- 1. Book Now -->
+            <a href="contact.html" class="action-btn btn-book-now">
+                <div class="btn-icon"><i class="fa-solid fa-scroll"></i></div>
+                <div class="btn-text">
+                    <span class="btn-title">Book Now</span>
+                    <span class="btn-subtitle">Puja booking form</span>
+                </div>
+            </a>
+
+            <!-- 2. WhatsApp -->
+            <a href="https://wa.me/919893615850?text=Namaste%20Pandit%20ji,%20I%20want%20to%20inquire%20about%20Puja%20services." target="_blank" class="action-btn btn-wa-now">
+                <div class="btn-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div class="btn-text">
+                    <span class="btn-title">WhatsApp</span>
+                    <span class="btn-subtitle">Chat instantly</span>
+                </div>
+            </a>
+
+            <!-- 3. Call Us -->
+            <a href="tel:+919893615850" class="action-btn btn-call-now">
+                <div class="btn-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                <div class="btn-text">
+                    <span class="btn-title">Call Us</span>
+                    <span class="btn-subtitle">+91 98936 15850</span>
+                </div>
+                <span class="btn-om">ॐ</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================================================
+    1. PUJA SECTION (ALL PUJA) - WITHOUT READ MORE
+    ========================================================================== -->
+<section class="puja-section" id="puja">
+    <h2 class="puja-main-title">हमारी सभी पूजाएँ</h2>
+
+    <div class="puja-grid">
+        <!-- Card 1 -->
+        <div class="puja-card">
+            <div class="puja-img-wrapper">
+                <img src="https://asset.gecdesigns.com/img/wallpapers/happy-ganesh-chaturthi-2025-wishes-image-for-whatsapp-status-with-lord-ganesha-glowing-diyas-and-incense-sr26082501-cover.webp" alt="गणेश पूजा" onerror="this.src='om.jpg'">
+            </div>
+            <div class="puja-card-content">
+                <div class="puja-badge">गणेश पूजा</div>
+                <p class="puja-desc">
+                    गणेश पूजा भगवान गणेश को समर्पित एक अत्यंत महत्वपूर्ण हिंदू अनुष्ठान है, जो विघ्नहर्ता और बुद्धि के दाता हैं। किसी भी नए कार्य की शुरुआत में सुख-समृद्धि हेतु यह पूजा की जाती है।
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="puja-card">
+            <div class="puja-img-wrapper">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWR0P1JYvKJbqrpcP9S_c16cqs0qCwBbFAh4iYRHdXAg&s=10" alt="सत्यनारायण पूजा" onerror="this.src='om.jpg'">
+            </div>
+            <div class="puja-card-content">
+                <div class="puja-badge">सत्यनारायण पूजा</div>
+                <p class="puja-desc">
+                    सत्यनारायण पूजा भगवान सत्यनारायण (विष्णु जी) को समर्पित एक पवित्र धार्मिक अनुष्ठान है, जो उत्तम स्वास्थ्य, धन, समृद्धि और परिवार में सुख-शांति हेतु संपन्न की जाती है।
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="puja-card">
+            <div class="puja-img-wrapper">
+                <img src="https://static.wixstatic.com/media/6642a4_8930a82d27434739a6aeaf5fc2d4e2fe~mv2.jpg/v1/fill/w_568,h_378,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/6642a4_8930a82d27434739a6aeaf5fc2d4e2fe~mv2.jpg" alt="रुद्राभिषेक पूजा" onerror="this.src='om.jpg'">
+            </div>
+            <div class="puja-card-content">
+                <div class="puja-badge">रुद्राभिषेक पूजा</div>
+                <p class="puja-desc">
+                    रुद्राभिषेक पूजा भगवान शिव को समर्पित एक पवित्र वैदिक अनुष्ठान है, जो समस्त नकारात्मक ऊर्जाओं के निवारण, स्वास्थ्य लाभ और ग्रह शांति के लिए संपन्न की जाती है।
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="show-all-wrapper">
+        <a href="services.html" class="show-all-btn">सभी पूजाएँ देखें</a>
+    </div>
+</section>
+
+<!-- ==========================================================================
+     2. JYOTISH SERVICES SECTION - WITHOUT READ MORE
+     ========================================================================== -->
+<section class="services-section" id="services">
+    <div class="section-header">
+        <p class="section-subtitle">— वैदिक और आध्यात्मिक मार्गदर्शन —</p>
+        <h2 class="section-title">हमारी ज्योतिष सेवाएँ</h2>
+        <p class="section-desc">सटीक कुंडली विश्लेषण, वैदिक उपाय और आध्यात्मिक मार्गदर्शन.</p>
+    </div>
+
+    <div class="services-grid">
+        <!-- Card 1: करियर मार्गदर्शन -->
+        <div class="service-card">
+            <div class="card-image-box">
+                <img src="career.jpg" alt="करियर मार्गदर्शन" onerror="this.src='om.jpg'">
+            </div>
+            <div class="card-content">
+                <h3>करियर मार्गदर्शन</h3>
+                <p>करियर में तरक्की, नौकरी में बदलाव, पदोन्नति और सफलता के लिए विशेषज्ञ द्वारा कुंडली का गहन विश्लेषण।</p>
+            </div>
+        </div>
+
+        <!-- Card 2: स्वास्थ्य ज्योतिष -->
+        <div class="service-card">
+            <div class="card-image-box">
+                <img src="Jyotish.jpg" alt="स्वास्थ्य ज्योतिष" onerror="this.src='om.jpg'">
+            </div>
+            <div class="card-content">
+                <h3>स्वास्थ्य ज्योतिष</h3>
+                <p>अच्छी सेहत के लिए स्वास्थ्य संबंधी भविष्यवाणियां, ग्रहों के प्रभाव का अध्ययन और सटीक वैदिक उपाय।</p>
+            </div>
+        </div>
+
+        <!-- Card 3: नौकरी और व्यवसाय -->
+        <div class="service-card">
+            <div class="card-image-box">
+                <img src="job.jpg" alt="नौकरी और व्यवसाय" onerror="this.src='om.jpg'">
+            </div>
+            <div class="card-content">
+                <h3>नौकरी और व्यवसाय</h3>
+                <p>करियर, नौकरी और व्यवसाय में रुकावटों के निवारण व अधिकतम समृद्धि के लिए विशेष ज्योतिषीय परामर्श।</p>
+            </div>
+        </div>
+
+        <!-- Card 4: शादी और प्रेम विवाह -->
+        <div class="service-card">
+            <div class="card-image-box">
+                <img src="marriage.jpg" alt="शादी और प्रेम विवाह" onerror="this.src='om.jpg'">
+            </div>
+            <div class="card-content">
+                <h3>शादी और प्रेम विवाह</h3>
+                <p>गुण मिलान, विवाह में आ रही देरी के दोष निवारण, अनुकूलता और प्रेम विवाह के लिए सटीक मार्गदर्शन।</p>
+            </div>
+        </div>
+
+        <!-- Card 5: Kundali Paramarsh -->
+        <div class="service-card card-paramarsh">
+            <div class="card-image-box">
+                <img src="KundaliB.jpg" alt="कुंडली परामर्श" onerror="this.src='om.jpg'">
+            </div>
+            <div class="card-content">
+                <h3>कुंडली परामर्श</h3>
+                <p>आपकी जन्मपत्री (कुंडली) का सूक्ष्म विश्लेषण कर जीवन के सभी महत्वपूर्ण पहलुओं पर व्यक्तिगत मार्गदर्शन।</p>
+            </div>
+        </div>
+
+        <!-- Card 6: Marriage Mahurat -->
+        <div class="service-card card-mahurat">
+            <div class="card-image-box">
+                <img src="vivah_mahurat.jpg" alt="विवाह मुहूर्त" onerror="this.src='om.jpg'">
+            </div>
+            <div class="card-content">
+                <h3>विवाह मुहूर्त</h3>
+                <p>दंपत्ति के सुखमय, समृद्ध और दीर्घायु वैवाहिक जीवन के लिए शुभ लग्न एवं सर्वश्रेष्ठ विवाह मुहूर्त का चयन।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="show-all-wrapper">
+        <a href="jyotish-service.html" class="show-all-btn">सभी ज्योतिष सेवाएँ देखें</a>
+    </div>
+</section>
+
+<!-- ==========================================================================
+     WHY CHOOSE PANDITJI SECTION
+     ========================================================================== -->
+<section class="why-choose-us-section why-choose-home-section">
+    <div class="why-choose-container">
+
+        <div class="section-header">
+            <p class="section-subtitle">— हमारा आश्वासन —</p>
+            <h2 class="section-title">Why Choose Panditji</h2>
+            <p class="section-desc">Pure Vedic traditions, personalized remedies, and dedicated seva for complete spiritual well-being.</p>
+        </div>
+
+        <div class="why-choose-grid">
+
+            <!-- Card 1 -->
+            <div class="why-card">
+                <div class="why-icon-box">
+                    <i class="fa-solid fa-fire-burner"></i>
+                </div>
+                <h3>Authentic Vedic Rituals</h3>
+                <p>Complete Shastra Vidhi ceremonies with pure samagri, accurate mantra pronunciation, and no shortcuts.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="why-card">
+                <div class="why-icon-box">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <h3>12+ Years Experience</h3>
+                <p>Yajurveda Adhyayan, 101 & 51 Kundi Yagya Acharya with thousands of successful ceremonies worldwide.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="why-card">
+                <div class="why-icon-box">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </div>
+                <h3>Personalized Guidance</h3>
+                <p>Tailored astrological remedies and puja recommendations based solely on your Kundli planetary positions.</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="why-card">
+                <div class="why-icon-box">
+                    <i class="fa-solid fa-house-chimney"></i>
+                </div>
+                <h3>At Home or Online</h3>
+                <p>In-person rituals at your premises or live online video sankalp connecting devotees from anywhere in the world.</p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="why-card">
+                <div class="why-icon-box">
+                    <i class="fa-solid fa-tags"></i>
+                </div>
+                <h3>Transparent Pricing</h3>
+                <p>Fair, affordable dakshina with complete clarity on samagri and expenses — absolutely no hidden charges.</p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="why-card">
+                <div class="why-icon-box">
+                    <i class="fa-solid fa-shield-heart"></i>
+                </div>
+                <h3>Complete Shastra Vidhi</h3>
+                <p>All 16 Sanskaars, Havan, Yagya, Griha Pravesh, Vastu Shanti and Navgrah rituals performed with Vedic discipline.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================================================
+     HOW OUR SERVICE WORKS SECTION
+     ========================================================================== -->
+<section class="booking-steps-section how-works-section">
+    <div class="booking-steps-header">
+        <span class="sub-title">— सरल एवं सुगम प्रक्रिया —</span>
+        <h2>How Our Service Works</h2>
+    </div>
+
+    <div class="booking-steps-grid how-works-grid">
+
+        <!-- Step 1 -->
+        <div class="step-card">
+            <div class="step-badge">1</div>
+            <div class="step-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <h4>Contact & Consult</h4>
+            <p>Call or WhatsApp Panditji to share your requirement — puja, havan, kundli, or shubh muhurat.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card">
+            <div class="step-badge">2</div>
+            <div class="step-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <h4>Fix Date & Muhurat</h4>
+            <p>Confirm the best shubh date and muhurat, samagri list, and finalise complete booking details.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card">
+            <div class="step-badge">3</div>
+            <div class="step-icon"><i class="fa-solid fa-hands-praying"></i></div>
+            <h4>Puja Performed</h4>
+            <p>Complete Vedic ritual panditji performs with accurate mantras at your home or via live online sankalp.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step-card">
+            <div class="step-badge">4</div>
+            <div class="step-icon"><i class="fa-solid fa-heart"></i></div>
+            <h4>Prasad & Follow-Up</h4>
+            <p>Receive prasad, post-puja guidance, and recommended follow-up rituals for maximum spiritual benefit.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ==========================================================================
+     WHAT DEVOTEES SAY SECTION
+     ========================================================================== -->
+<section class="devotees-say-section">
+    <div class="section-header">
+        <p class="section-subtitle">— श्रद्धा हमारी पहचान —</p>
+        <h2 class="section-title">What Devotees Say</h2>
+        <p class="section-desc">Genuine experiences of devotees who found peace and divine blessings through Panditji's services.</p>
+    </div>
+
+    <div class="devotees-say-grid">
+        <!-- Testimonial 1 -->
+        <div class="devotee-card">
+            <div class="devotee-stars">★★★★★</div>
+            <p class="devotee-text">"Pandit AUGUST VYAS ji performed our Griha Pravesh and Vastu Puja with full Vedic ritual. His accurate mantra chanting brought immense peace to our new home."</p>
+            <div class="devotee-author">
+                <div class="devotee-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="devotee-details">
+                    <h4>Rajesh Sharma</h4>
+                    <span>Indore, MP</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="devotee-card">
+            <div class="devotee-stars">★★★★★</div>
+            <p class="devotee-text">"We organized a Satyanarayan Katha and Navgraha Shanti through online consultation. Pandit Ji explained every ritual step-by-step. Truly divine experience!"</p>
+            <div class="devotee-author">
+                <div class="devotee-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="devotee-details">
+                    <h4>Anita Verma</h4>
+                    <span>Ujjain, MP</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="devotee-card">
+            <div class="devotee-stars">★★★★★</div>
+            <p class="devotee-text">"Got my Kundli reading done for marriage compatibility. The astrological analysis and simple remedies suggested by Pandit Ji were extremely effective."</p>
+            <div class="devotee-author">
+                <div class="devotee-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="devotee-details">
+                    <h4>Priya Patel</h4>
+                    <span>Bhopal, MP</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================================================
+     NEED HELP CARD SECTION
+     ========================================================================== -->
+<section class="need-help-section">
+    <div class="need-help-card">
+        <div class="need-help-icon">
+            <i class="fa-solid fa-hands-praying"></i>
+        </div>
+        <div class="need-help-text">
+            <h2>Need Help?</h2>
+            <p>Book your Puja, Havan, or Kundli consultation — we are here to guide you on your spiritual journey.</p>
+        </div>
+        <div class="need-help-actions">
+            <a href="tel:+919893615850" class="need-help-btn btn-call-help">
+                <i class="fa-solid fa-phone-volume"></i> Call Now
+            </a>
+            <a href="contact.html" class="need-help-btn btn-book-puja">
+                <i class="fa-solid fa-scroll"></i> Book Puja Now
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================================================
+     EXPERIENCE STATS BAR
+     ========================================================================== -->
+<div class="about-stats-container">
+    <div class="stat-item">
+        <h2>12+</h2>
+        <p>Years Experience</p>
+    </div>
+    <div class="stat-item">
+        <h2>50+</h2>
+        <p>शादी विधान</p>
+    </div>
+    <div class="stat-item">
+        <h2>150+</h2>
+        <p>वास्तु & गृह प्रवेश</p>
+    </div>
+    <div class="stat-item">
+        <h2>500+</h2>
+        <p>यज्ञ & हवन</p>
+    </div>
+</div>
+
+    <!-- TRUST FEATURES BANNER -->
+    <section class="trust-banner">
+        <div class="trust-grid">
+            <!-- Feature 1 -->
+            <div class="trust-card">
+                <div class="trust-icon"><i class="fa-solid fa-lock"></i></div>
+                <h4>100% CONFIDENTIAL</h4>
+                <p>Your private consultations stay completely protected.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="trust-card">
+                <div class="trust-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h4>EXPERIENCED ASTROLOGERS</h4>
+                <p>Years of authentic Vedic knowledge and remedies.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="trust-card">
+                <div class="trust-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h4>QUICK & ACCURATE PREDICTION</h4>
+                <p>Precise Kundli readings tailored to your queries.</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="trust-card">
+                <div class="trust-icon"><i class="fa-solid fa-video"></i></div>
+                <h4>ONLINE CONSULTATION</h4>
+                <p>Connect easily over phone call or WhatsApp video.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FLOATING QUICK-ACTION BUTTONS (Bottom Right) -->
+    <div class="floating-buttons">
+        <a href="contact.html" class="float-btn float-book" title="Book Now">Book</a>
+        <a href="https://wa.me/919893615850" target="_blank" class="float-btn float-wa" title="WhatsApp Us"><i
+                class="fa-brands fa-whatsapp"></i></a>
+<a href="tel:+919893615850" class="float-btn float-call" title="Call Us"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <!-- 6. POPUP MODAL FOR "READ MORE" BUTTON -->
+    <div class="modal-overlay" id="serviceModal">
+        <div class="modal-card">
+            <button class="close-btn" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-icon"><i class="fa-solid fa-om"></i></div>
+            <h3 id="modalTitle">Service Title</h3>
+            <p id="modalDescription">Detailed service description goes here...</p>
+<a href="tel:+919893615850" class="btn-consult"><i class="fa-solid fa-hands-praying"></i> Book
+                Consultation</a>
+        </div>
+    </div>
+
+
+
+    <!-- OUR SERVICES AREA SECTION -->
+    <section class="services-area-section">
+        <h2 class="services-area-title">OUR SERVICE AREA</h2>
+
+        <div class="location-container">
+            <div class="location-row">
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> INDORE
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> UJJAIN
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> BHOPAL
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> DEWAS
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> RATLAM
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> MANDSAUR
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> NEEMUCH
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> Mhow
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> Pithampur
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> KHANDWA
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> KHARGONE
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> RAJGARH
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> ALL INDIA ONLINE
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN FOOTER SECTION -->
+    <footer class="main-footer">
+        <div class="footer-container">
+
+            <!-- Column 1: Brand & About -->
+            <div class="footer-col col-about">
+                <div class="footer-brand">
+                    <i class="fa-solid fa-om brand-icon"></i>
+                    <div class="brand-text">
+                        <h3>Vaidik Puja Path</h3>
+                        <span>VEDIC PUJA, HAVAN & RITUAL SERVICES</span>
+                    </div>
+                </div>
+                <div class="footer-divider"><span>ॐ</span></div>
+                <p class="footer-desc">
+                    Vaidik Puja Path provides authentic Vedic Puja, Havan, Katha, Rudrabhishek, Satyanarayan Katha,
+                    Griha Pravesh, Bhoomi Pujan, Navgraha Shanti, Marriage Rituals, and all 16 Hindu Sanskar services
+                    across India and Worldwide.
+                </p>
+                <p class="footer-desc highlight-desc">
+                    <strong>Key Qualifications:</strong> 12+ Years of Panditai Experience, Yajurveda Adhyayan, 101 Kundi
+                    Yagya Acharya, 51 Kundi Yagya Acharya.
+                </p>
+                <div class="footer-serve">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>We serve devotees in Indore Annpurna and ALL INDIA.</span>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col col-links">
+                <h4 class="footer-title">QUICK LINKS</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+                <ul class="footer-list">
+                    <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Puja Services</a></li>
+                    <li><a href="jyotish-service.html"><i class="fa-solid fa-chevron-right"></i> Jyotish Service</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+
+            <!-- Column 4: Contact & Social Media -->
+            <div class="footer-col col-social">
+                <h4 class="footer-title">GET IN TOUCH</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+
+                <div class="social-links-list">
+                    <a href="mailto:aacharyaaugustya@gmail.com" class="social-item gmail">
+                        <span class="icon-circle"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="social-text">aacharyaaugustya@gmail.com</span>
+                    </a>
+                    <a href="https://wa.me/919893615850" target="_blank" class="social-item whatsapp">
+                        <span class="icon-circle"><i class="fa-brands fa-whatsapp"></i></span>
+                        <span class="social-text">WhatsApp</span>
+                    </a>
+                    <a href="tel:+919893615850" class="social-item phone">
+                        <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+                        <span class="social-text">+91 9893615850</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Copyright Banner -->
+        <div class="footer-bottom">
+            <p>Vaidik Puja Path © 2026 | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

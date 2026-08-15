@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us & Puja Registration - Vaidik Puja Path</title>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="contact-page">
+<div id="flower-container" aria-hidden="true"></div>
+    <!-- 1. HEADER & NAVIGATION -->
+ <header>
+    <div class="navbar">
+        <a href="index.html" class="logo">PANDIT AUGUST VYAS</a>
+        
+        <!-- Hamburger Menu Button (Three Horizontal Lines) -->
+        <button class="hamburger-menu" id="hamburger-btn" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="services.html">Puja Services</a></li>
+            <li><a href="jyotish-service.html">Jyotish Service</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+</header>
+
+    <!-- 2. PAGE BANNER -->
+    <section class="page-banner">
+        <div class="banner-content">
+            <h1>Contact Us & Online Booking</h1>
+            <p><a href="index.html">Home</a> / <span>Contact Us</span></p>
+        </div>
+    </section>
+
+    <!-- 3. MAIN CONTACT & FORM SECTION -->
+    <section class="contact-section">
+        <div class="contact-container">
+
+            <!-- LEFT COLUMN: Contact Details -->
+            <div class="contact-info-card">
+                <p class="section-subtitle">— GET IN TOUCH —</p>
+                <h2>Connect with Pandit AUGUST VYAS ji</h2>
+                <p class="info-desc">
+                    Book authentic Vedic Pujas, Mahayagyas, Griha Pravesh, or Astrological Kundali consultations. Available for in-person rituals in Indore and online services worldwide.
+                </p>
+
+                <div class="info-details-list">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-text">
+                            <h4>Phone Call</h4>
+                            <p><a href="tel:+919893615850">+91 98936 15850</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="info-text">
+                            <h4>WhatsApp Consultation</h4>
+                            <p><a href="https://wa.me/919893615850" target="_blank">+91 98936 15850</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-text">
+                            <h4>Email Address</h4>
+                            <p><a href="mailto:aacharyaaugustya@gmail.com">aacharyaaugustya@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-text">
+                            <h4>Service Location</h4>
+                            <p>Indore Annpurna & All India / Worldwide Online</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Registration & Booking Form -->
+            <div class="contact-form-card">
+                <div class="form-header">
+                    <i class="fa-solid fa-om form-om"></i>
+                    <h3>Puja Registration & Inquiry Form</h3>
+                    <p>Fill in your details below to send a direct booking request.</p>
+                </div>
+
+                <!-- Form submits directly via FormSubmit -->
+                <form action="https://formsubmit.co/aacharyaaugustya@gmail.com" method="POST" class="booking-form">
+                    
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New Puja Booking Request - Vaidik Puja Path">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <!-- User Full Name -->
+                    <div class="form-group">
+                        <label for="userName"><i class="fa-solid fa-user"></i> Full Name (पूरा नाम)</label>
+                        <input type="text" id="userName" name="Name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <!-- User Mobile Number -->
+                    <div class="form-group">
+                        <label for="userPhone"><i class="fa-solid fa-phone"></i> Mobile Number (मोबाइल नंबर)</label>
+                        <input type="tel" id="userPhone" name="Phone" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" required>
+                    </div>
+
+                    <!-- User Email -->
+                    <div class="form-group">
+                        <label for="userEmail"><i class="fa-solid fa-envelope"></i> Email Address (ईमेल)</label>
+                        <input type="email" id="userEmail" name="Email" placeholder="Enter your email address" required>
+                    </div>
+
+                    <!-- Requirement Dropdown (All Pujas & Rituals) -->
+                    <div class="form-group">
+                        <label for="pujaRequirement"><i class="fa-solid fa-dharmachakra"></i> Select Puja / Service (पूजन चुनें)</label>
+                        <select id="pujaRequirement" name="Selected_Puja_Requirement" required>
+                            <option value="" disabled selected>-- Choose Puja or Astrology Service --</option>
+                            
+                            <!-- Festival Puja -->
+                            <optgroup label="Festival Puja (त्यौहार पूजा)">
+                                <option value="Ganesh Chaturthi Puja">Ganesh Chaturthi Puja</option>
+                                <option value="Nav Durga Puja">Nav Durga Puja</option>
+                                <option value="Diwali Mahalaxmi Puja">Diwali Mahalaxmi Puja</option>
+                                <option value="Maha Shivratri Abhishekam">Maha Shivratri Abhishekam</option>
+                            </optgroup>
+
+                            <!-- General Puja -->
+                            <optgroup label="General Puja (सामान्य पूजा)">
+                                <option value="Ganesh Puja">Ganesh Puja</option>
+                                <option value="Satyanarayan Katha v Puja">Satyanarayan Katha v Puja</option>
+                                <option value="Shiv Puja & Rudrabhishek">Shiv Puja & Rudrabhishek</option>
+                                <option value="Shravan Mas Puja">Shravan Mas Puja</option>
+                                <option value="Sundarkand Path">Sundarkand Path</option>
+                            </optgroup>
+
+                            <!-- Vastu & Griha Pravesh -->
+                            <optgroup label="Vastu & Housewarming (वास्तु एवं गृह प्रवेश)">
+                                <option value="Vastu Puja">Vastu Puja</option>
+                                <option value="Griha Pravesh Puja">Griha Pravesh Puja</option>
+                                <option value="Bhoomi Pujan">Bhoomi Pujan</option>
+                            </optgroup>
+
+                            <!-- Special & 16 Sanskar -->
+                            <optgroup label="Special & Sanskar Puja (16 संस्कार)">
+                                <option value="16 Sanskar Puja">16 Sanskar Puja (Namkaran, Mundan, Janeu, etc.)</option>
+                                <option value="Durga Saptashati Path">Durga Saptashati Path</option>
+                                <option value="Mahamrityunjay Jaap">Mahamrityunjay Jaap</option>
+                            </optgroup>
+
+                            <!-- Grah Shanti & Dosh Nivaran -->
+                            <optgroup label="Grah Shanti & Dosh Nivaran (दोष निवारण)">
+                                <option value="Grah Shanti Puja">Grah Shanti Puja</option>
+                                <option value="Grah Dosh Nivaran Puja">Grah Dosh Nivaran Puja</option>
+                                <option value="Kaal Sarp Dosh Shanti">Kaal Sarp Dosh Shanti</option>
+                                <option value="Mangal Dosh / Bhat Puja">Mangal Dosh / Bhat Puja</option>
+                                <option value="Gand Mool Nakshatra Shanti">Gand Mool Nakshatra Shanti</option>
+                                <option value="Rahu-Ketu Peeda Shanti">Rahu-Ketu Peeda Shanti</option>
+                            </optgroup>
+
+                            <!-- Navgraha Puja -->
+                            <optgroup label="Navgraha Puja (नवग्रह पूजन)">
+                                <option value="Surya Graha Puja">1. Surya Graha Puja</option>
+                                <option value="Chandra Graha Puja">2. Chandra Graha Puja</option>
+                                <option value="Mangal Graha Puja">3. Mangal Graha Puja</option>
+                                <option value="Budh Graha Puja">4. Budh Graha Puja</option>
+                                <option value="Guru Brihaspati Puja">5. Guru (Brihaspati) Puja</option>
+                                <option value="Shukra Graha Puja">6. Shukra Graha Puja</option>
+                                <option value="Shani Graha Puja">7. Shani Graha Puja</option>
+                                <option value="Rahu Graha Puja">8. Rahu Graha Puja</option>
+                                <option value="Ketu Graha Puja">9. Ketu Graha Puja</option>
+                            </optgroup>
+
+                            <!-- Havans & Yagya -->
+                            <optgroup label="Havans & Yagya (हवन एवं यज्ञ)">
+                                <option value="Rudrabhishek & Rudra Havan">Rudrabhishek & Rudra Havan</option>
+                                <option value="Navchandi Mahayagya">Navchandi Mahayagya</option>
+                                <option value="51 & 101 Kundi Yagya Acharya">51 & 101 Kundi Yagya Acharya</option>
+                                <option value="Anya All Pujas v Havan">Anya All Pujas v Havan</option>
+                            </optgroup>
+
+                            <!-- Kundali & Astrology -->
+                            <optgroup label="Kundali & Astrology (ज्योतिष परामर्श)">
+                                <option value="Kundali Paramarsh">Kundali Paramarsh (Horoscope Consultation)</option>
+                                <option value="Vivah Muhurat & Matchmaking">Vivah Muhurat & Matchmaking</option>
+                                <option value="Career & Business Horoscope">Career & Business Horoscope</option>
+                                <option value="Gemstone Recommendation">Gemstone Recommendation</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <!-- Additional Message / Preferred Date -->
+                    <div class="form-group">
+                        <label for="userMessage"><i class="fa-solid fa-pen"></i> Preferred Date / Address / Notes (संदेश)</label>
+                        <textarea id="userMessage" name="Message" rows="3" placeholder="Enter preferred date, address or any special requirements..."></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-solid fa-paper-plane"></i> Submit Registration (रजिस्ट्रेशन भेजें)
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. FEEDBACK & REVIEW FORM SECTION -->
+    <section class="feedback-section">
+        <div class="feedback-container">
+            <div class="feedback-card">
+                <div class="form-header">
+                    <i class="fa-solid fa-star-half-stroke form-om"></i>
+                    <h3>Devotee Feedback & Experience (प्रतिक्रिया एवं सुझाव)</h3>
+                    <p>Share your valuable experience with Pandit AUGUST VYAS ji to help us improve our services.</p>
+                </div>
+
+                <form action="https://formsubmit.co/aacharyaaugustya@gmail.com" method="POST" class="feedback-form">
+                    
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New Devotee Feedback - Vaidik Puja Path">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <div class="feedback-grid">
+                        <!-- Name -->
+                        <div class="form-group">
+                            <label for="feedbackName"><i class="fa-solid fa-user"></i> Your Name (आपका नाम)</label>
+                            <input type="text" id="feedbackName" name="Devotee_Name" placeholder="Enter your name" required>
+                        </div>
+
+                        <!-- Location/City -->
+                        <div class="form-group">
+                            <label for="feedbackCity"><i class="fa-solid fa-location-dot"></i> City / Location (शहर)</label>
+                            <input type="text" id="feedbackCity" name="City" placeholder="e.g. Indore, Delhi, Mumbai" required>
+                        </div>
+                    </div>
+
+                    <div class="feedback-grid">
+                        <!-- Service Availed -->
+                        <div class="form-group">
+                            <label for="feedbackService"><i class="fa-solid fa-dharmachakra"></i> Service Availed (करवाई गई पूजा)</label>
+                            <input type="text" id="feedbackService" name="Puja_Availed" placeholder="e.g. Griha Pravesh, Kundali Analysis, Rudrabhishek" required>
+                        </div>
+
+                        <!-- Star Rating Selection -->
+                        <div class="form-group">
+                            <label for="feedbackRating"><i class="fa-solid fa-star"></i> Rate Your Experience (रेटिंग)</label>
+                            <select id="feedbackRating" name="Rating" required>
+                                <option value="" disabled selected>-- Select Rating --</option>
+                                <option value="5 Stars - Excellent">⭐⭐⭐⭐⭐ 5 Stars (उत्कृष्ट)</option>
+                                <option value="4 Stars - Very Good">⭐⭐⭐⭐ 4 Stars (बहुत अच्छा)</option>
+                                <option value="3 Stars - Good">⭐⭐⭐ 3 Stars (अच्छा)</option>
+                                <option value="2 Stars - Average">⭐⭐ 2 Stars (सामान्य)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Feedback Text -->
+                    <div class="form-group">
+                        <label for="feedbackComments"><i class="fa-solid fa-comment-dots"></i> Your Comments / Review (अनुभव एवं संदेश)</label>
+                        <textarea id="feedbackComments" name="Feedback_Comments" rows="3" placeholder="Describe your experience with Vedic vidhi, mantra chanting, or guidance..." required></textarea>
+                    </div>
+
+                    <!-- Submit Feedback Button -->
+                    <button type="submit" class="btn-submit btn-feedback-submit">
+                        <i class="fa-solid fa-heart"></i> Send Feedback (फीडबैक भेजें)
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FLOATING QUICK-ACTION BUTTONS -->
+    <div class="floating-buttons">
+        <a href="contact.html" class="float-btn float-book" title="Book Now">Book</a>
+        <a href="tel:+919893615850" class="float-btn float-call" title="Call Us"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/919893615850" target="_blank" class="float-btn float-wa" title="WhatsApp Us"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <!-- 5B. NEED HELP CARD SECTION -->
+    <section class="need-help-section">
+        <div class="need-help-card">
+            <div class="need-help-icon">
+                <i class="fa-solid fa-hands-praying"></i>
+            </div>
+            <div class="need-help-text">
+                <h2>Need Help?</h2>
+                <p>Book your Puja, Havan, or Kundli consultation — we are here to guide you on your spiritual journey.</p>
+            </div>
+            <div class="need-help-actions">
+                <a href="tel:+919893615850" class="need-help-btn btn-call-help">
+                    <i class="fa-solid fa-phone-volume"></i> Call Now
+                </a>
+                <a href="contact.html" class="need-help-btn btn-book-puja">
+                    <i class="fa-solid fa-scroll"></i> Book Puja Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. OUR SERVICES AREA SECTION -->
+    <section class="services-area-section">
+        <h2 class="services-area-title">OUR SERVICES AREA</h2>
+        <div class="location-container">
+            <div class="location-row">
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> INDORE
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> UJJAIN
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> BHOPAL
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> DEWAS
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> RATLAM
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> MANDSAUR
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> NEEMUCH
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> Mhow
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> Pithampur
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> KHANDWA
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> KHARGONE
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> RAJGARH
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> ALL INDIA ONLINE
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MAIN FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            
+            <div class="footer-col col-about">
+                <div class="footer-brand">
+                    <i class="fa-solid fa-om brand-icon"></i>
+                    <div class="brand-text">
+                        <h3>Vaidik Puja Path</h3>
+                        <span>VEDIC PUJA, HAVAN & RITUAL SERVICES</span>
+                    </div>
+                </div>
+                <div class="footer-divider"><span>ॐ</span></div>
+                <p class="footer-desc">
+                    Vaidik Puja Path provides authentic Vedic Puja, Havan, Katha, Rudrabhishek, Satyanarayan Katha, Griha Pravesh, Bhoomi Pujan, Navgraha Shanti, Marriage Rituals, and all 16 Hindu Sanskar services across India and Worldwide.
+                </p>
+                <p class="footer-desc highlight-desc">
+                    <strong>Under Guidance of:</strong> Pandit AUGUST VYAS ji (12+ Years Experience, Yajurveda Adhyayan, 101 & 51 Kundi Yagya Acharya).
+                </p>
+                <div class="footer-serve">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>We serve devotees in Indore Annpurna and ALL INDIA.</span>
+                </div>
+            </div>
+
+            <div class="footer-col col-links">
+                <h4 class="footer-title">QUICK LINKS</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+                <ul class="footer-list">
+                    <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Puja Services</a></li>
+                    <li><a href="jyotish-service.html"><i class="fa-solid fa-chevron-right"></i> Jyotish Service</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="portfolio.html"><i class="fa-solid fa-chevron-right"></i> Portfolio</a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-services">
+                <h4 class="footer-title">PUJA SERVICES</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+                <ul class="footer-list">
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Festival Puja</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> General Puja</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Vastu & Griha Pravesh</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Special & 16 Sanskar</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Grah Shanti & Dosh Nivaran</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Havans & Yagya</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-social">
+                <h4 class="footer-title">GET IN TOUCH</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+                
+                <div class="social-links-list">
+                    <a href="mailto:aacharyaaugustya@gmail.com" class="social-item gmail">
+                        <span class="icon-circle"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="social-text">aacharyaaugustya@gmail.com</span>
+                    </a>
+                    <a href="https://wa.me/919893615850" target="_blank" class="social-item whatsapp">
+                        <span class="icon-circle"><i class="fa-brands fa-whatsapp"></i></span>
+                        <span class="social-text">WhatsApp</span>
+                    </a>
+                    <a href="tel:+919893615850" class="social-item phone">
+                        <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+                        <span class="social-text">+91 98936 15850</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Vaidik Puja Path © 2026 | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

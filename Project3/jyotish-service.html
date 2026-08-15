@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyotish Service - Vaidik Puja Path</title>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="flower-container" aria-hidden="true"></div>
+    <!-- 1. HEADER & NAVIGATION -->
+   <header>
+    <div class="navbar">
+        <a href="index.html" class="logo">PANDIT AUGUST VYAS</a>
+        
+        <!-- Hamburger Menu Button (Three Horizontal Lines) -->
+        <button class="hamburger-menu" id="hamburger-btn" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="services.html">Puja Services</a></li>
+            <li><a href="jyotish-service.html" class="active">Jyotish Service</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+</header>
+
+    <!-- 2. PAGE BANNER -->
+    <section class="page-banner">
+        <div class="banner-content">
+            <h1>Jyotish & Astrology Services</h1>
+            <p><a href="index.html">Home</a> / <span>Jyotish Service</span></p>
+        </div>
+    </section>
+
+    <!-- ANIMATED 3-IMAGE GALLERY SECTION -->
+    <section class="animated-gallery-section">
+        <div class="gallery-container">
+            <div class="section-header">
+                <p class="section-subtitle">— वैदिक ज्योतिष मार्गदर्शन —</p>
+                <h2 class="section-title">Astrology & Kundli Guidance</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Image 1 -->
+                <div class="gallery-card">
+                    <div class="gallery-img-wrapper">
+                        <img src="Jyotish.jpg" alt="Vedic Jyotish Consultation">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <i class="fa-solid fa-star-and-crescent gallery-icon"></i>
+                            <h3>Vedic Jyotish Analysis</h3>
+                            <p>Accurate Planetary Position Analysis</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image 2 -->
+                <div class="gallery-card">
+                    <div class="gallery-img-wrapper">
+                        <img src="KundaliB.jpg" alt="Kundli Consultation">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <i class="fa-solid fa-om gallery-icon"></i>
+                            <h3>Kundli Consultation</h3>
+                            <p>Personalized Astrological Guidance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image 3 -->
+                <div class="gallery-card">
+                    <div class="gallery-img-wrapper">
+                        <img src="vivah_mahurat.jpg" alt="Vivah Muhurat Consultation">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <i class="fa-solid fa-ring gallery-icon"></i>
+                            <h3>Vivah Muhurat & Matchmaking</h3>
+                            <p>Gun Milan & Auspicious Wedding Dates</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CATEGORIZED JYOTISH SERVICES SECTION -->
+    <section class="puja-section">
+        <div class="section-header">
+            <p class="section-subtitle">— वैदिक ज्योतिष सेवाएँ —</p>
+            <h2 class="puja-main-title">OUR JYOTISH SERVICES</h2>
+            <p class="section-desc">Accurate horoscope analysis and genuine Vedic remedies by Pandit AUGUST VYAS ji for every aspect of life.</p>
+        </div>
+
+        <!-- 1. LIFE GUIDANCE SERVICES -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-wand-magic-sparkles"></i> Life Guidance Consultations (जीवन मार्गदर्शन)</h3>
+            <div class="puja-grid">
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="career.jpg" alt="Career Guidance">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Career Guidance</div>
+                        <p class="puja-desc">
+                            In-depth horoscope analysis for job promotion, career change, and professional growth...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Career Guidance', 'Detailed planetary analysis by Pandit AUGUST VYAS ji for career stability, job switch timing, promotion, and professional success with effective Vedic remedies.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="Jyotish.jpg" alt="Health Astrology">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Health Astrology</div>
+                        <p class="puja-desc">
+                            Study of planetary effects on health, chronic illness predictions, and healing remedies...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Health Astrology', 'Detailed analysis of your 6th, 8th and 12th houses to identify health risks and effective simple remedies for long-term wellness.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="job.jpg" alt="Job & Business Consultation">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Job & Business Consultation</div>
+                        <p class="puja-desc">
+                            Guidance for employment stability, business growth, investments, and new startups...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Job & Business Consultation', 'Remedies to overcome stagnant growth, office politics, financial losses, and identifying the best timing for new professional ventures.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="marriage.jpg" alt="Marriage and Love Astrology">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Marriage & Love Astrology</div>
+                        <p class="puja-desc">
+                            Gun Milan, love marriage compatibility, marriage delay dosha correction, and harmony...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Marriage & Love Astrology', 'Analysis of 7th house, Venus, Jupiter and Navamamsha chart for marital happiness, love compatibility and family harmony.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. KUNDLI & HOROSCOPE SERVICES -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-scroll"></i> Kundli & Horoscope (कुंडली परामर्श)</h3>
+            <div class="puja-grid">
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="imgG.jpg" alt="Kundali Paramarsh">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Kundali Paramarsh</div>
+                        <p class="puja-desc">
+                            Complete evaluation of birth chart, Mahadasha, Antardasha and future predictions...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Kundali Paramarsh', 'In-depth analysis of your Janam Patri by Pandit AUGUST VYAS ji to understand planetary positions, Dasha timing of events, and remedies for obstacles.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="Vedic-Vivah-Sanskar.jpg" alt="Vivah Muhurat & Matchmaking">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Vivah Muhurat & Matchmaking</div>
+                        <p class="puja-desc">
+                            Gun Milan, Kundli matching for couples, and most auspicious wedding date selection...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Vivah Muhurat & Matchmaking', 'Ensures marital compatibility through 36 Gun Milan analysis, Nadi Dosha check, Manglik Dosha remedies, and auspicious timing.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mahurat.jpg" alt="Mahurat Selection">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Shubh Muhurat Selection</div>
+                        <p class="puja-desc">
+                            Auspicious date and time selection for Griha Pravesh, Mundan, Namkaran, Investment...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Shubh Muhurat Selection', 'Complete Panchang-based Muhurat calculation for all auspicious events grounded in your personal birth chart.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="gemstones.jpg" alt="Gemstone Recommendation">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Gemstone Recommendation</div>
+                        <p class="puja-desc">
+                            Scientific and authentic consultation on suitable birthstones (Rashi Ratna)...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Gemstone Consultation', 'Analysis of weak vs strong favorable planets to prescribe authentic gemstones for positive life transformation.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. GRAH DOSH NIVARAN -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-shield-halved"></i> Grah Dosh Nivaran (ग्रह दोष निवारण)</h3>
+            <div class="puja-grid">
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mangal_shanti.jpg" alt="Mangal Dosh Nivaran">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Mangal Dosh Nivaran</div>
+                        <p class="puja-desc">
+                            Remedy for Manglik Dosh in 1st, 4th, 7th, 8th and 12th house causing marriage delays...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Mangal Dosh Nivaran', 'Special Bhat Puja and Mangal Shanti performed to neutralize Manglik dosha and ensure smooth marital life.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu-ketu.jpg" alt="Kaal Sarp Dosh Nivaran">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Kaal Sarp Dosh Nivaran</div>
+                        <p class="puja-desc">
+                            When Rahu and Ketu hem all seven planets, causing career and personal delays...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Kaal Sarp Dosh Nivaran', 'Vedic Rahu-Ketu mantra chanting, Nag-Nagin pujan, and Jal Visarjan guided by Pandit AUGUST VYAS ji.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="shani.jpg" alt="Shani Sade Sati & Dhaiya">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Shani Sade Sati & Dhaiya</div>
+                        <p class="puja-desc">
+                            Pacification remedies for Sade Sati, Dhaiya, and Shani Mahadasha hardships...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Shani Sade Sati Remedies', 'Special Shani Tailabhishek and Mantra Japa to neutralize Saturn hardships, chronic illness, and professional struggles.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mangal_shanti.jpg" alt="Pitra Dosh Nivaran">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Pitra Dosh Nivaran</div>
+                        <p class="puja-desc">
+                            Remedies for ancestral dosha causing obstacles in childbirth, career and family peace...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Pitra Dosh Nivaran', 'Pind Daan, Tarpan, and Pitra Shanti Havan guided by Pandit AUGUST VYAS ji for ancestral blessings.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu.jpg" alt="Rahu Dosh Nivaran">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Rahu Dosh Nivaran</div>
+                        <p class="puja-desc">
+                            Remedies for Rahu-related addictions, confusion, sudden losses, and phobias...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Rahu Dosh Nivaran', 'Rahu Beej Mantra Jaap and Dan-Shanti performed for clearance of illusions, sudden obstacles and mental clarity.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. NAVGRAHA PLANETARY PUJA -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-dharmachakra"></i> Navgraha Shanti & Planet Pooja (नवग्रह शांति एवं ग्रह पूजन)</h3>
+            <div class="puja-grid">
+                <!-- 1. Surya Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="sun.jpg" alt="Surya Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">1. Surya Graha Puja</div>
+                        <p class="puja-desc">
+                            Worship of Sun God for confidence, government job success, fatherly blessings, and high social status...
+                            <span class="read-more-link" onclick="openModal('Surya Graha Puja', 'Sun Puja performed by Pandit AUGUST VYAS ji to enhance leadership qualities, resolve heart or eye problems, and gain government honor.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. Chandra Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="moon.jpg" alt="Chandra Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">2. Chandra Graha Puja</div>
+                        <p class="puja-desc">
+                            Pacification of Moon for mental peace, emotional stability, depression and good health...
+                            <span class="read-more-link" onclick="openModal('Chandra Graha Puja', 'Moon Puja to balance mind, improve mother-child relations, and resolve anxiety or insomnia caused by weak Moon.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3. Mangal Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mars.jpg" alt="Mangal Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">3. Mangal Graha Puja</div>
+                        <p class="puja-desc">
+                            Mars pacification and Bhat Puja for removing Manglik Dosh, marriage delays and conflicts...
+                            <span class="read-more-link" onclick="openModal('Mangal Graha Puja', 'Special Mangal Shanti ritual to cure Manglik Dosh, resolve marital disagreements, and boost bravery.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4. Budh Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mercury.jpg" alt="Budh Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">4. Budh Graha Puja</div>
+                        <p class="puja-desc">
+                            Worship of Mercury for intellect, sharp memory, business profits and communication...
+                            <span class="read-more-link" onclick="openModal('Budh Graha Puja', 'Mercury Pujan for students and business owners to increase analytical power, trade growth, and clear communication.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5. Guru Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="jupitar.jpg" alt="Guru Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">5. Guru (Brihaspati) Puja</div>
+                        <p class="puja-desc">
+                            Jupiter worship for higher education, happy marriage, child fortune and spiritual wisdom...
+                            <span class="read-more-link" onclick="openModal('Guru Brihaspati Puja', 'Brihaspati Puja by Pandit AUGUST VYAS ji to attract prosperity, wisdom, marital happiness, and academic success.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 6. Shukra Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="venus.jpg" alt="Shukra Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">6. Shukra Graha Puja</div>
+                        <p class="puja-desc">
+                            Venus worship for wealth, luxury, artistic success, marital love and comfort...
+                            <span class="read-more-link" onclick="openModal('Shukra Graha Puja', 'Venus Shanti to enhance attraction, relationship harmony, financial abundance, and luxury in life.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 7. Shani Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="shani.jpg" alt="Shani Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">7. Shani Graha Puja</div>
+                        <p class="puja-desc">
+                            Saturn pacification, Telabhishek and Havan to ease Sade Sati, Dhaiya and career delays...
+                            <span class="read-more-link" onclick="openModal('Shani Graha Puja', 'Shani Telo Abhishek and Mantra Japa to neutralize Saturn hardships, chronic illness, and professional struggles.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 8. Rahu Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu.jpg" alt="Rahu Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">8. Rahu Graha Puja</div>
+                        <p class="puja-desc">
+                            Pacification of shadow planet Rahu for sudden losses, addictions and confusion...
+                            <span class="read-more-link" onclick="openModal('Rahu Graha Puja', 'Rahu Beej Mantra Jaap and Dan-Shanti performed by Pandit AUGUST VYAS ji to clear illusions and sudden obstacles.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 9. Ketu Graha -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu-ketu.jpg" alt="Ketu Graha Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">9. Ketu Graha Puja</div>
+                        <p class="puja-desc">
+                            Ketu worship to eliminate mysterious health issues, career setbacks and negative thoughts...
+                            <span class="read-more-link" onclick="openModal('Ketu Graha Puja', 'Ketu Mantra Japa and Havan to bestow spiritual insight, clear health issues, and grant focus.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Rahu-Ketu Peeda Shanti -->
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu-ketu.jpg" alt="Rahu Ketu Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Rahu-Ketu Peeda Shanti</div>
+                        <p class="puja-desc">
+                            Targeted Japa and Dan-Pujan for ill-placed Rahu or Ketu causing sudden confusion...
+                            <span class="read-more-link" onclick="openModal('Rahu Ketu Shanti', 'Beej Mantra Jaap and pacification Havan to overcome mental restlessness and unexpected obstacles.')">Read More</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. PLANET (GRAHA) SHANTI PUJAS -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-sun"></i> Planet (Graha) Shanti Pujas (ग्रह शांति पूजा)</h3>
+            <div class="puja-grid">
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mangal_shanti.jpg" alt="Navagraha Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Navagraha Shanti Puja</div>
+                        <p class="puja-desc">
+                            Worships all nine planets (Surya, Chandra, Mangal, Budh, Guru, Shukra, Shani, Rahu, Ketu) to balance energy...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Navagraha Shanti Puja', 'Complete Navagraha Havan and Japa performed by Pandit AUGUST VYAS ji to balance all nine planetary energies and harmonize your birth chart.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mangal_shanti.jpg" alt="Mangal Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Mangal Shanti Puja</div>
+                        <p class="puja-desc">
+                            Calms Mars (Mangal) for marriage delays, anger issues, and relationship conflicts...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Mangal Shanti Puja', 'Special Mars pacification ritual to reduce anger, calm marriage-related issues, and resolve disputes caused by Manglik dosha.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="shani.jpg" alt="Shani Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Shani Shanti Puja</div>
+                        <p class="puja-desc">
+                            Relieves hard times like Sade Sati, Dhaiya, and Shani Mahadasha hardships...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Shani Shanti Puja', 'Shani Telabhishek, Mantra Japa, and Havan to ease Saturn difficulties, career delays, and health challenges.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu-ketu.jpg" alt="Rahu Ketu Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Rahu-Ketu Shanti Puja</div>
+                        <p class="puja-desc">
+                            Reduces sudden stress, hidden obstacles, and confusion caused by Rahu and Ketu...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Rahu Ketu Shanti Puja', 'Rahu-Ketu Beej Mantra Japa and pacification Havan to clear sudden stress, hidden blocks, and spiritual confusion.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="jupitar.jpg" alt="Guru Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Guru Shanti Puja</div>
+                        <p class="puja-desc">
+                            Invites wisdom, growth, good health, education and spiritual prosperity...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Guru Shanti Puja', 'Brihaspati Puja and Havan to strengthen Jupiter, enhance education, invoke wisdom, and attract growth and good fortune.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. DOSH NIVARAN PUJAS -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-shield-halved"></i> Dosh Nivaran Pujas (दोष निवारण पूजा)</h3>
+            <div class="puja-grid">
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="rahu-ketu.jpg" alt="Kaal Sarp Dosh Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Kaal Sarp Dosh Puja</div>
+                        <p class="puja-desc">
+                            Clears blockages caused by planetary alignments of Rahu-Ketu in the birth chart...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Kaal Sarp Dosh Puja', 'Vedic Rahu-Ketu Nag Nagin Pujan, Nag Panchami rituals, and Vishnu Narayan Bali performed to clear Kaal Sarp blockages and unlock opportunities.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="maa.jpg" alt="Pitra Dosh Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Pitra Dosh Shanti Puja</div>
+                        <p class="puja-desc">
+                            Honors ancestors to bring family harmony, and caste peace in children and career...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Pitra Dosh Shanti Puja', 'Pind Daan, Tarpan, and Pitra Shanti Havan performed by Pandit AUGUST VYAS ji to honor ancestors and remove ancestral dosha obstacles in life.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mangal_shanti.jpg" alt="Manglik Dosh Nivaran">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Manglik Dosh Nivaran</div>
+                        <p class="puja-desc">
+                            Balances marriage delays from Mars placement in the 1st, 4th, 7th, 8th or 12th house...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Manglik Dosh Nivaran', 'Special Bhat Puja and Mangal Shanti ritual to balance marriage delays caused by Mars placement and ensure a smooth, happy marriage.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="om.jpg" alt="Gandmool Nakshatra Shanti">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Gandmool Nakshatra Shanti</div>
+                        <p class="puja-desc">
+                            Heals birth star imbalances for children born in Gandmool Nakshatras...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Gandmool Nakshatra Shanti', 'Special Nakshatra Shanti Havan and Mantra recitation performed to heal birth star imbalances for the welfare and protection of children.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. GENERAL HEALING & PROTECTION PUJAS -->
+        <div class="puja-category-block">
+            <h3 class="category-title"><i class="fa-solid fa-hand-holding-heart"></i> Healing & Protection Pujas (स्वास्थ्य एवं सुरक्षा पूजा)</h3>
+            <div class="puja-grid">
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="mahamrityunjay.jpg" alt="Maha Mrityunjaya Japa">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Maha Mrityunjaya Japa</div>
+                        <p class="puja-desc">
+                            Prays to Lord Shiva for health, long life, and protection from accidents...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Maha Mrityunjaya Japa', '1,25,000 or 51,000 Mahamrityunjaya Japa with Dashansh Havan for healing, longevity, and protection against severe illness and accidents.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="shivling2.jpg" alt="Rudrabhishek Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Rudrabhishek</div>
+                        <p class="puja-desc">
+                            Bathes the Shiva Lingam with panchamrit to clear negative energy...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Rudrabhishek', 'Sacred Shiva Abhishekam with panchamrit, bilva patra, and Rudri mantras to clear negativity, bring health, peace, and divine blessings.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="puja-card">
+                    <div class="puja-img-wrapper">
+                        <img src="vastu.jpg" alt="Vaastu Shanti Puja">
+                    </div>
+                    <div class="puja-card-content">
+                        <div class="puja-badge">Vaastu Shanti Puja</div>
+                        <p class="puja-desc">
+                            Cleanses home or office building energies for harmony and prosperity...
+                            <a href="javascript:void(0)" class="read-more-link" onclick="openModal('Vaastu Shanti Puja', 'Vastu Shanti Havan, Nag Pujan, and Bhoomi Pujan to cleanse and balance daily, office, and building energies for positive vibration.')">Read More</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ==========================================================================
+     TRANSPARENT 3-STEP CONSULTATION PROCESS BANNER
+     ========================================================================== -->
+    <div class="booking-steps-section">
+        <div class="booking-steps-header">
+            <span class="sub-title">— सरल एवं सुगम प्रक्रिया —</span>
+            <h2>How To Book A Jyotish Consultation</h2>
+        </div>
+
+        <div class="booking-steps-grid">
+            <div class="step-card">
+                <div class="step-badge">1</div>
+                <h4>Share Birth Details</h4>
+                <p>Provide your date, time, and place of birth along with your specific question or area of concern.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-badge">2</div>
+                <h4>Kundli Analysis</h4>
+                <p>Connect with Pandit ji for a detailed planetary analysis and understanding of your horoscope.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-badge">3</div>
+                <h4>Vedic Remedies</h4>
+                <p>Receive accurate predictions and simple, effective Vedic remedies tailored to your chart.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+     JYOTISH CONSULTATION CARDS
+     ========================================================================== -->
+    <div class="services-grid">
+
+        <!-- Service Card 1 -->
+        <div class="service-card">
+            <div class="service-card-header">
+                <span class="puja-icon">🔮</span>
+                <h3>Kundali Paramarsh</h3>
+            </div>
+            <p class="service-desc">
+                Complete evaluation of your birth chart, planetary Mahadasha, Antardasha, and future predictions for career, health, wealth, and marriage.
+            </p>
+
+            <div class="puja-meta-tags">
+                <span class="meta-tag"><i class="fa-regular fa-clock"></i> 45 - 60 Mins</span>
+                <span class="meta-tag"><i class="fa-solid fa-book-open"></i> Birth Chart Analysis</span>
+                <span class="meta-tag"><i class="fa-solid fa-video"></i> In-Person / Video Call</span>
+            </div>
+
+            <div class="service-card-actions">
+                <a href="contact.html" class="btn-inquire">
+                    <i class="fa-solid fa-calendar-check"></i> Book Consultation
+                </a>
+                <a href="https://wa.me/919893615850?text=Namaste%20Pandit%20ji,%20I%20want%20to%20book%20a%20Kundali%20Parsaamarsh." target="_blank" class="btn-puja-wa">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card">
+            <div class="service-card-header">
+                <span class="puja-icon">💍</span>
+                <h3>Vivah Muhurat & Gun Milan</h3>
+            </div>
+            <p class="service-desc">
+                Complete Kundli matching for couples, 36 Gun Milan analysis, Nadi Dosha check, and selection of the most auspicious wedding date.
+            </p>
+
+            <div class="puja-meta-tags">
+                <span class="meta-tag"><i class="fa-regular fa-clock"></i> 30 - 45 Mins</span>
+                <span class="meta-tag"><i class="fa-solid fa-heart"></i> Matching & Compatibility</span>
+                <span class="meta-tag"><i class="fa-solid fa-calendar-days"></i> Muhurat Selection</span>
+            </div>
+
+            <div class="service-card-actions">
+                <a href="contact.html" class="btn-inquire">
+                    <i class="fa-solid fa-calendar-check"></i> Book Consultation
+                </a>
+                <a href="https://wa.me/919893615850?text=Namaste%20Pandit%20ji,%20I%20want%20to%20consult%20for%20Vivah%20Muhurat." target="_blank" class="btn-puja-wa">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card">
+            <div class="service-card-header">
+                <span class="puja-icon">💼</span>
+                <h3>Career & Business Horoscope</h3>
+            </div>
+            <p class="service-desc">
+                Guidance regarding job stability, career growth, business investments, and the perfect time for new professional ventures.
+            </p>
+
+            <div class="puja-meta-tags">
+                <span class="meta-tag"><i class="fa-regular fa-clock"></i> 45 - 60 Mins</span>
+                <span class="meta-tag"><i class="fa-solid fa-briefcase"></i> Career & Finance</span>
+                <span class="meta-tag"><i class="fa-solid fa-video"></i> In-Person / Video Call</span>
+            </div>
+
+            <div class="service-card-actions">
+                <a href="contact.html" class="btn-inquire">
+                    <i class="fa-solid fa-calendar-check"></i> Book Consultation
+                </a>
+                <a href="https://wa.me/919893615850?text=Namaste%20Pandit%20ji,%20I%20want%20to%20consult%20for%20Career%20Astrology." target="_blank" class="btn-puja-wa">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ==========================================================================
+     ASTROLOGY & KUNDLI SERVICES SECTION
+     ========================================================================== -->
+    <section class="services-section" style="background-color: #f8f3e6; padding-top: 50px; padding-bottom: 50px;">
+        <div class="section-header">
+            <p class="section-subtitle">— HOROSCOPE & CONSULTATION —</p>
+            <h2 class="section-title">Additional Astrological Services</h2>
+            <p class="section-desc">Accurate horoscope calculations, astrological predictions, and personalized remedies by Pandit AUGUST VYAS ji.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-gem"></i></div>
+                <h3>Gemstone Recommendation</h3>
+                <p>Scientific and authentic consultation on suitable birthstones (Rashi Ratna) to enhance favorable planets.</p>
+                <button class="read-more-btn" onclick="openModal('Gemstone Consultation', 'Analysis of weak vs strong favorable planets to prescribe authentic gemstones for positive life transformation.')">Read More</button>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-compass"></i></div>
+                <h3>Shubh Muhurat Selection</h3>
+                <p>Panchang-based calculations for auspicious dates and times for Griha Pravesh, Business Launch, and Puja events.</p>
+                <button class="read-more-btn" onclick="openModal('Shubh Muhurat Selection', 'Muhurat calculation based on your Janma Rashi and Panchang for auspicious event timing.')">Read More</button>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-heart"></i></div>
+                <h3>Relationship & Love Astrology</h3>
+                <p>Guidance for love life, compatibility, relationship conflicts, and remedies for marital harmony.</p>
+                <button class="read-more-btn" onclick="openModal('Relationship & Love Astrology', 'Analysis of your love chart and relationship patterns with remedies for better understanding and harmony.')">Read More</button>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-child"></i></div>
+                <h3>Santan (Child) Astrology</h3>
+                <p>Analysis of 5th house for childbirth, child health, education, and planetary remedies for child prosperity.</p>
+                <button class="read-more-btn" onclick="openModal('Santan Child Astrology', 'Analysis of your 5th house, Jupiter and Moon to provide remedies for childbirth and child well-being.')">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         FLOATING QUICK-ACTION BUTTONS
+         ========================================================================== -->
+    <div class="floating-buttons">
+        <a href="contact.html" class="float-btn float-book" title="Book Now">Book</a>
+        <a href="tel:+919893615850" class="float-btn float-call" title="Call Us"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/919893615850" target="_blank" class="float-btn float-wa" title="WhatsApp Us"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <!-- POPUP MODAL FOR READ MORE -->
+    <div class="modal-overlay" id="serviceModal">
+        <div class="modal-card">
+            <button class="close-btn" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-icon"><i class="fa-solid fa-om"></i></div>
+            <h3 id="modalTitle">Service Title</h3>
+            <p id="modalDescription">Detailed service description goes here...</p>
+            <a href="tel:+919893615850" class="btn-consult"><i class="fa-solid fa-hands-praying"></i> Book Consultation</a>
+        </div>
+    </div>
+
+    <!-- NEED HELP CARD SECTION -->
+    <section class="need-help-section">
+        <div class="need-help-card">
+            <div class="need-help-icon">
+                <i class="fa-solid fa-hands-praying"></i>
+            </div>
+            <div class="need-help-text">
+                <h2>Need Help?</h2>
+                <p>Book your Puja, Havan, or Kundli consultation — we are here to guide you on your spiritual journey.</p>
+            </div>
+            <div class="need-help-actions">
+                <a href="tel:+919893615850" class="need-help-btn btn-call-help">
+                    <i class="fa-solid fa-phone-volume"></i> Call Now
+                </a>
+                <a href="contact.html" class="need-help-btn btn-book-puja">
+                    <i class="fa-solid fa-scroll"></i> Book Puja Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR SERVICES AREA SECTION -->
+    <section class="services-area-section">
+        <h2 class="services-area-title">OUR SERVICES AREA</h2>
+
+        <div class="location-container">
+            <div class="location-row">
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> INDORE
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> UJJAIN
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> BHOPAL
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> DEWAS
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> RATLAM
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> MANDSAUR
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> NEEMUCH
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> Mhow
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> Pithampur
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> KHANDWA
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> KHARGONE
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> RAJGARH
+                </div>
+                <div class="location-item">
+                    <i class="fa-solid fa-location-dot"></i> ALL INDIA ONLINE
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         JYOTISH SERVICES - FREQUENTLY ASKED QUESTIONS (FAQ)
+         ========================================================================== -->
+    <section class="puja-faq-section">
+        <div class="faq-header">
+            <span class="faq-subtitle">— अक्सर पूछे जाने वाले प्रश्न —</span>
+            <h2 class="faq-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+            <!-- Question 1 -->
+            <details class="faq-item" open>
+                <summary class="faq-question">
+                    <span>What details are required for Kundli consultation?</span>
+                    <span class="faq-icon"></span>
+                </summary>
+                <p class="faq-answer">
+                    Please share your date of birth, exact time of birth, and place of birth. If available, birth place timezone and coordinates help make the chart highly accurate. For marriage related queries, both partners' details are required.
+                </p>
+            </details>
+
+            <!-- Question 2 -->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Can I get a Kundli consultation online?</span>
+                    <span class="faq-icon"></span>
+                </summary>
+                <p class="faq-answer">
+                    Yes, consultations are available through live video (Google Meet / WhatsApp Video) as well as by phone or detailed written report. You can share your details via WhatsApp and receive a complete personalized analysis.
+                </p>
+            </details>
+
+            <!-- Question 3 -->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>What is the consultation fee?</span>
+                    <span class="faq-icon"></span>
+                </summary>
+                <p class="faq-answer">
+                    As per our general consultation policy, the Vedic Jyotish consultation fee is Rs. 50 only. Please contact us directly for confirm current charges and any special packages.
+                </p>
+            </details>
+
+            <!-- Question 4 -->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Do you perform Grah Shanti or Dosh Nivaran Pujas?</span>
+                    <span class="faq-icon"></span>
+                </summary>
+                <p class="faq-answer">
+                    Yes. Based on your dosha analysis (Mangal Dosh, Kaal Sarp Dosh, Sade Sati, etc.), Pandit ji prescribes and performs the appropriate Navgraha Shanti, Havan, or Puja rituals with complete Vedic Vidhi-Vidhan.
+                </p>
+            </details>
+
+            <!-- Question 5 -->
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Can you recommend gems or gemstones for my horoscope?</span>
+                    <span class="faq-icon"></span>
+                </summary>
+                <p class="faq-answer">
+                    Yes. After careful analysis of your birth chart and planetary strengths, Pandit ji recommends authentic gemstones and correct directions for wearing them, along with any necessary Puja or Mantra Japa.
+                </p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         ONLINE CONSULTATION / DISTANCE IS NOT A BARRIER BANNER
+         ========================================================================== -->
+    <div class="online-sankalp-banner">
+        <div class="sankalp-content">
+            <span class="sankalp-icon">🌐</span>
+            <div class="sankalp-text">
+                <h3>Distance Is Not A Barrier | देश-विदेश से ज्योतिष परामर्श</h3>
+                <p>Live Video Consultations, personalized birth chart analysis, and online remedies available for devotees across India and abroad.</p>
+            </div>
+        </div>
+        <a href="https://wa.me/919893615850?text=Namaste%20Pandit%20ji,%20I%20want%20to%20inquire%20about%20Jyotish%20Consultation." target="_blank" class="btn-sankalp-wa">
+            <i class="fa-brands fa-whatsapp"></i> Inquire Jyotish Consultation
+        </a>
+    </div>
+
+    <!-- 8. MAIN FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-container">
+
+            <!-- Column 1: Brand & About -->
+            <div class="footer-col col-about">
+                <div class="footer-brand">
+                    <i class="fa-solid fa-om brand-icon"></i>
+                    <div class="brand-text">
+                        <h3>Vaidik Puja Path</h3>
+                        <span>VEDIC PUJA, HAVAN & RITUAL SERVICES</span>
+                    </div>
+                </div>
+                <div class="footer-divider"><span>ॐ</span></div>
+                <p class="footer-desc">
+                    Vaidik Puja Path provides authentic Vedic Puja, Havan, Katha, Rudrabhishek, Satyanarayan Katha, Griha Pravesh, Bhoomi Pujan, Navgraha Shanti, Marriage Rituals, and all 16 Hindu Sanskar services across India and Worldwide.
+                </p>
+                <p class="footer-desc highlight-desc">
+                    <strong>Under Guidance of:</strong> Pandit AUGUST VYAS ji (12+ Years Experience, Yajurveda Adhyayan, 101 & 51 Kundi Yagya Acharya).
+                </p>
+                <div class="footer-serve">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>We serve devotees in Indore Annpurna and ALL INDIA.</span>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col col-links">
+                <h4 class="footer-title">QUICK LINKS</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+                <ul class="footer-list">
+                    <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Puja Services</a></li>
+                    <li><a href="jyotish-service.html"><i class="fa-solid fa-chevron-right"></i> Jyotish Service</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="portfolio.html"><i class="fa-solid fa-chevron-right"></i> Portfolio</a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Puja Services -->
+            <div class="footer-col col-services">
+                <h4 class="footer-title">PUJA SERVICES</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+                <ul class="footer-list">
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Festival Puja</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> General Puja</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Vastu & Griha Prashant</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Special & 16 Sanskar</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Grah Shanti & Dosh Nivaran</a></li>
+                    <li><a href="services.html"><i class="fa-solid fa-dharmachakra"></i> Havans & Yagya</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact & Social Media -->
+            <div class="footer-col col-social">
+                <h4 class="footer-title">GET IN TOUCH</h4>
+                <div class="footer-title-divider"><span>✦</span></div>
+
+                <div class="social-links-list">
+                    <a href="mailto:aacharyaaugustya@gmail.com" class="social-item gmail">
+                        <span class="icon-circle"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="social-text">aacharyaaugustya@gmail.com</span>
+                    </a>
+                    <a href="https://wa.me/919893615850" target="_blank" class="social-item whatsapp">
+                        <span class="icon-circle"><i class="fa-brands fa-whatsapp"></i></span>
+                        <span class="social-text">WhatsApp</span>
+                    </a>
+                    <a href="tel:+919893615850" class="social-item phone">
+                        <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+                        <span class="social-text">+91 98936 15850</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Vaidik Puja Path © 2026 | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
